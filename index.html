@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>慢慢泡泡 — 解压小游戏</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header>
+      <div>
+        <p class="eyebrow">放松一会儿</p>
+        <h1>慢慢泡泡</h1>
+      </div>
+      <button id="reset" class="reset" type="button" aria-label="重新生成泡泡">重新开始</button>
+    </header>
+
+    <section id="board" class="board" aria-label="泡泡游戏区域"></section>
+
+    <footer>
+      <span id="counter">已戳破 0 个</span>
+      <span class="hint">轻轻戳破每一颗泡泡</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
